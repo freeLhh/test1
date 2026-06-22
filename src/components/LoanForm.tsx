@@ -86,6 +86,7 @@ export default function LoanForm() {
             step={5}
             value={downPaymentPercent}
             onChange={(e) => setDownPaymentPercent(Number(e.target.value))}
+            style={{ '--range-progress': `${(downPaymentPercent / 80) * 100}%` } as React.CSSProperties}
             className="w-full h-2 bg-slate-700 rounded-full appearance-none cursor-pointer accent-amber-500"
           />
           <div className="flex justify-between text-[10px] text-slate-500 mt-1">
